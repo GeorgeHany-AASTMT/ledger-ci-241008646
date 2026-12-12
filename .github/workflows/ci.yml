@@ -21,7 +21,7 @@ jobs:
 
       - name: Stage 2 - Generate Payment Ledger Audit Report
         run: |
-          ./scripts/generate_ledger.sh batches > REPORT.md
+          ./scripts/generate_ledger.sh tests/sample_batches > REPORT.md
           cat REPORT.md
           cat REPORT.md >> "$GITHUB_STEP_SUMMARY"
 
